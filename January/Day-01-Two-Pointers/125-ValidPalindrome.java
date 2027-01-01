@@ -1,5 +1,5 @@
 class Solution {
-    public boolean 125-ValidPalindrome(String s) {
+    public boolean isPalindrome(String s) {
 
         // if we use s=s.toLowerCase() it will create a new string which will change the 
         // time complexity from O(1) to O(n). So thats why we converted each character to lower case 
