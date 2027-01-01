@@ -49,3 +49,24 @@ Determine whether a given string is a palindrome, considering only alphanumeric 
 ### Learning
 - Practiced the Two Pointers technique on a sorted array.
 - Understood the difference between 0-based and 1-based indexing.
+
+## Problem 3: Move Zeroes
+
+- **LeetCode:** [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
+- **Difficulty:** Easy
+- **Topic:** Two Pointers
+
+### Approach
+- Use two pointers: `i` scans the array and `j` tracks the next position for a non-zero element.
+- If `nums[i]` is non-zero, swap `nums[i]` and `nums[j]`.
+- Increment both pointers after swapping.
+- If `nums[i]` is zero, increment only `i`.
+
+### Complexity
+- Time: O(n)
+- Space: O(1)
+
+### Learning
+- Practiced in-place array modification.
+- Learned how to swap two array elements using a temporary variable.
+- Understood the slow and fast pointer technique.
