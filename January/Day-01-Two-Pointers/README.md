@@ -28,3 +28,24 @@ Determine whether a given string is a palindrome, considering only alphanumeric 
 - Practised skipping non-alphanumeric characters.
 - Learned case-insensitive character comparisons.
 - Improved understanding of time and space complexity.
+
+## Problem 2: Two Sum II - Input Array Is Sorted
+
+- **LeetCode:** [167. Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+- **Difficulty:** Medium
+- **Topic:** Two Pointers
+
+### Approach
+- Initialize `left` at the beginning and `right` at the end.
+- Calculate the sum of both elements.
+- If sum equals target, return their 1-indexed positions.
+- If sum is smaller, move `left` forward.
+- If sum is larger, move `right` backward.
+
+### Complexity
+- Time: O(n)
+- Space: O(1)
+
+### Learning
+- Practiced the Two Pointers technique on a sorted array.
+- Understood the difference between 0-based and 1-based indexing.
