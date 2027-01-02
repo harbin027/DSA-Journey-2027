@@ -34,6 +34,16 @@ I'm dedicating 2027 to improving my problem-solving skills, mastering DSA using 
 | Day | Problem | Topic | Status |
 |---|---|---|---|
 | 01 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | ✅ Completed |
+| 01 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Two Pointers | ✅ Completed |
+| 01 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | ✅ Completed |
+| 02 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two Pointers | ✅ Completed |
+
+### Current Statistics
+
+- **Days Completed:** 2
+- **Problems Solved:** 4
+- **Topics Covered:** Two Pointers
+- **Language:** Java
 
 ---
 
