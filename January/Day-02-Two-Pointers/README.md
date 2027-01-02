@@ -99,11 +99,28 @@
 - Time: O(n)
 - Auxiliary Space: O(1)
 
+### 7. Merge Sorted Array
+
+- **LeetCode:** [#88](https://leetcode.com/problems/merge-sorted-array/)
+- **Difficulty:** Easy
+- **Topic:** Two Pointers
+
+**Approach:**
+- Used pointers at the end of both sorted arrays.
+- Compared elements from right to left.
+- Placed the larger element at the end of `nums1`.
+- Copied remaining elements from `nums2` when necessary.
+- Merged the arrays in-place without using extra space.
+
+**Complexity:**
+- Time: O(m + n)
+- Auxiliary Space: O(1)
+
 ---
 
 ## Day 2 Summary
 
-- Problems Solved: 6
+- Problems Solved: 7
 - Topics: Two Pointers, Sorting
 - Language: Java
 
