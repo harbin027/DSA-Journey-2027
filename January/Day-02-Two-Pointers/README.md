@@ -116,11 +116,28 @@
 - Time: O(m + n)
 - Auxiliary Space: O(1)
 
+### 8. Squares of a Sorted Array
+
+- **LeetCode:** [#977](https://leetcode.com/problems/squares-of-a-sorted-array/)
+- **Difficulty:** Easy
+- **Topic:** Two Pointers
+
+**Approach:**
+- Initialized two pointers at opposite ends of the sorted array.
+- Compared the absolute values at both pointers.
+- Squared the larger absolute value.
+- Filled the result array from right to left.
+- Moved the pointer corresponding to the selected element.
+
+**Complexity:**
+- Time: O(n)
+- Auxiliary Space: O(n)
+
 ---
 
 ## Day 2 Summary
 
-- Problems Solved: 7
+- Problems Solved: 8
 - Topics: Two Pointers, Sorting
 - Language: Java
 
