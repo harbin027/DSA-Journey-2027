@@ -49,11 +49,28 @@
 - Time: O(n²)
 - Auxiliary Space: O(1), excluding sorting implementation.
 
+### 4. 4Sum
+
+- **LeetCode:** [#18](https://leetcode.com/problems/4sum/)
+- **Difficulty:** Medium
+- **Topic:** Sorting + Two Pointers
+
+**Approach:**
+- Sorted the array.
+- Fixed the first two elements using nested loops.
+- Used two pointers to find the remaining two elements.
+- Skipped duplicates to ensure unique quadruplets.
+- Used `long` to prevent integer overflow while calculating the sum.
+
+**Complexity:**
+- Time: O(n³)
+- Auxiliary Space: O(1), excluding sorting implementation and output.
+
 ---
 
 ## Day 2 Summary
 
-- Problems Solved: 3
+- Problems Solved: 4
 - Topics: Two Pointers, Sorting
 - Language: Java
 
