@@ -66,11 +66,27 @@
 - Time: O(n³)
 - Auxiliary Space: O(1), excluding sorting implementation and output.
 
+### 5. Remove Duplicates from Sorted Array
+
+- **LeetCode:** [#26](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
+- **Difficulty:** Easy
+- **Topic:** Two Pointers
+
+**Approach:**
+- Used two pointers to track unique elements and scan the array.
+- Compared the current element with the last unique element.
+- Moved unique elements forward in the array.
+- Returned the count of unique elements.
+
+**Complexity:**
+- Time: O(n)
+- Auxiliary Space: O(1)
+
 ---
 
 ## Day 2 Summary
 
-- Problems Solved: 4
+- Problems Solved: 5
 - Topics: Two Pointers, Sorting
 - Language: Java
 
