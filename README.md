@@ -37,11 +37,12 @@ I'm dedicating 2027 to improving my problem-solving skills, mastering DSA using 
 | 01 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Two Pointers | ✅ Completed |
 | 01 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | ✅ Completed |
 | 02 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two Pointers | ✅ Completed |
+| 02 | [3Sum](https://leetcode.com/problems/3sum/) | Sorting + Two Pointers | ✅ Completed |
 
 ### Current Statistics
 
 - **Days Completed:** 2
-- **Problems Solved:** 4
+- **Problems Solved:** 5
 - **Topics Covered:** Two Pointers
 - **Language:** Java
 

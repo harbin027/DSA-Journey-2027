@@ -1,27 +1,45 @@
 # Day 2 — Two Pointers
 
-## Problem 1: Container With Most Water
+## Problems Solved
 
-- **LeetCode:** [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+### 1. Container With Most Water
+
+- **LeetCode:** [#11](https://leetcode.com/problems/container-with-most-water/)
 - **Difficulty:** Medium
-- **Topic:** Two Pointers
+- **Approach:** Two Pointers
 
-### Approach
-- Initialize `left` at the beginning and `right` at the end.
-- Calculate the area using the shorter line and the distance between pointers.
-- Update the maximum area.
-- Move the pointer pointing to the shorter line.
-- Repeat until the pointers meet.
+**Key Learnings:**
+- Used pointers at opposite ends of the array.
+- Calculated area using the shorter line and width.
+- Moved the pointer at the shorter height.
+- Optimized brute force from O(n²) to O(n).
 
-### Formula
-
-`Area = Math.min(height[left], height[right]) * (right - left)`
-
-### Complexity
+**Complexity:**
 - Time: O(n)
 - Space: O(1)
 
-### Learning
-- Understood why the shorter pointer is moved.
-- Practiced calculating maximum area using Two Pointers.
-- Learned how to optimize a brute-force approach from O(n²) to O(n).
+### 2. 3Sum
+
+- **LeetCode:** [#15](https://leetcode.com/problems/3sum/)
+- **Difficulty:** Medium
+- **Approach:** Sorting + Two Pointers
+
+**Key Learnings:**
+- Sorted the array before applying Two Pointers.
+- Fixed one element and searched for two other elements.
+- Moved pointers based on the calculated sum.
+- Skipped duplicate values to ensure unique triplets.
+
+**Complexity:**
+- Time: O(n²)
+- Auxiliary Space: O(1), excluding sorting implementation and output.
+
+---
+
+## Day 2 Summary
+
+- Problems Solved: 2
+- Topic: Two Pointers
+- Language: Java
+
+**Consistency over perfection. One problem at a time!** 🚀
